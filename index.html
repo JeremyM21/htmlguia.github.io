@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guia Basica del Lenguaje HTML</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="banner">
+    <h1>Creación de una Página Web como Guia Basica del Lenguaje HTML</h1>
+    <p>Guia Educativa para Estudiantes de Primero de Informática</p>
+
+    <nav>
+        <button onclick="mostrarSeccion('inicio')">Inicio</button>
+        <button onclick="mostrarSeccion('html')">HTML</button>
+        <button onclick="mostrarSeccion('etiquetas')">Etiquetas</button>
+        <button onclick="mostrarSeccion('estructura')">Estructura</button>
+        <button onclick="mostrarSeccion('educacion')">Educación</button>
+        <button onclick="mostrarSeccion('juego')">Juego</button>
+    </nav>
+</header>
+
+<main>
+
+<section id="inicio" class="seccion activa">
+    <h2>Introducción General</h2>
+
+    <p>
+       Esta página web educativa ha sido creada con la finalidad de convertirse en una herramienta 
+       de apoyo académico para los estudiantes de primero de Informática, permitiendo fortalecer 
+       su proceso de aprendizaje en el área de programación. Su objetivo principal es facilitar 
+       la comprensión del lenguaje HTML mediante una explicación clara, ordenada y progresiva de 
+       sus conceptos fundamentales.
+       En la actualidad, el uso de la tecnología es indispensable en casi todos los ámbitos de la vida,
+       especialmente en la educación. Por esta razón, resulta fundamental que los estudiantes adquieran 
+       conocimientos básicos sobre programación, ya que estas habilidades les permiten comprender y participar 
+       activamente en el mundo digital. Dentro de este proceso formativo, el manejo de herramientas como HTML,
+       CSS y JavaScript es esencial, puesto que estas tecnologías hacen posible la creación de páginas web 
+       completas, organizadas, atractivas e interactivas.
+    </p>
+    <p> A pesar de la importancia de estos lenguajes, muchos estudiantes presentan dificultades al momento de 
+        aprenderlos, principalmente por la falta de recursos didácticos adecuados y por la complejidad de algunos 
+        contenidos técnicos, lo cual genera desinterés y bajo rendimiento académico. Frente a esta situación, 
+        esta página web ofrece una alternativa educativa que busca hacer del aprendizaje una experiencia más sencilla, 
+        dinámica y comprensible.
+        Mediante contenidos estructurados, ejemplos prácticos y actividades interactivas, la plataforma 
+        permitirá que los estudiantes desarrollen sus conocimientos de forma gradual, fortaleciendo sus 
+        habilidades tecnológicas y fomentando el aprendizaje autónomo. De esta manera, el proyecto contribuye 
+al mejoramiento del proceso educativo y prepara a los estudiantes para enfrentar los desafíos de la sociedad digital.
+    </p>
+ <iframe class="video-centro" width="560" height="315" src="https://www.youtube.com/embed/9tdc9Z6j-yM?si=fjgluLmza5m0i0yD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+</section>
+
+<section id="html" class="seccion">
+    <h2>Concepto y Características de HTML</h2>
+
+    <p>
+        HTML (HyperText Markup Language) es el lenguaje de marcado fundamental para
+         la creación de páginas web, ya que permite estructurar y organizar el contenido 
+         que se muestra en los navegadores de Internet, como textos, imágenes, enlaces, 
+         tablas, formularios y otros elementos multimedia. Su función principal es definir 
+         la estructura de una página web mediante el uso de etiquetas, las cuales indican al
+          navegador cómo debe presentarse cada elemento, facilitando así una correcta visualización
+           de la información. HTML no es un lenguaje de programación, sino un lenguaje de marcado, 
+           lo que significa que no ejecuta acciones lógicas, sino que describe la disposición del contenido.
+            Este lenguaje trabaja de manera complementaria con CSS, que se encarga del diseño y la 
+            apariencia visual de la página, y con JavaScript, que permite añadir interactividad y 
+            dinamismo, logrando sitios web modernos y funcionales. Gracias a su sintaxis sencilla 
+            y a su gran compatibilidad con todos los navegadores, HTML se ha convertido en una 
+            herramienta esencial en el desarrollo web y en el punto de partida para cualquier 
+            persona que desee aprender a crear y diseñar sitios en Internet.
+
+    </p>
+    <p>
+        Tenemos las siguientes caracteristicas:
+    </p>
+
+    <ul>
+        <li>Es un lenguaje de marcado: HTML no es un lenguaje de programación, 
+            sino un conjunto de etiquetas que permiten estructurar el contenido de una página web.</li>
+        <li>Es fácil de aprender: Su sintaxis es sencilla y comprensible, lo que
+             facilita que cualquier persona pueda comenzar a crear páginas web.</li>
+        <li>Es multiplataforma: Los archivos HTML pueden visualizarse correctamente 
+            en diferentes navegadores y sistemas operativos.</li>
+        <li>Permite integrar otros lenguajes: HTML puede combinarse con CSS para el 
+            diseño y con JavaScript para agregar interactividad y funciones dinámicas.</li>
+        <li>Organiza el contenido de forma estructurada: Mediante sus etiquetas se puede
+             ordenar textos, imágenes, enlaces, tablas y otros elementos de manera clara y lógica.</li>
+    </ul>
+
+     <img src="html.png" class="centro">
+</section>
+
+<section id="etiquetas" class="seccion">
+    <h2>¿Que son las etiquetas HTML?</h2>
+
+    <p>
+      Las etiquetas de HTML son instrucciones escritas entre los símbolos < > que
+       sirven para indicar al navegador cómo debe organizar y mostrar el contenido 
+       de una página web. Cada etiqueta cumple una función específica, como definir 
+       títulos, párrafos, imágenes, enlaces, tablas, formularios y muchos otros elementos.
+        Generalmente las etiquetas se escriben en pares: una etiqueta de apertura y otra
+         de cierre, aunque algunas no necesitan cierre, como (br) o (img). Gracias a las 
+         etiquetas, el contenido de una página web se presenta de forma ordenada, clara y
+          comprensible para el usuario, permitiendo así la correcta estructura y funcionamiento 
+          del sitio web.
+    </p>
+<img src="etiquetas.png" class="derecha" >
+    <ul>
+        <li>&lt;html&gt; define el documento HTML</li>
+        <li>&lt;head&gt; contiene información interna del sitio</li>
+        <li>&lt;title&gt; establece el título de la página</li>
+        <li>&lt;body&gt; alberga el contenido visible</li>
+        <li>&lt;h1&gt; a &lt;h6&gt; representan encabezados</li>
+        <li>&lt;p&gt; define párrafos de texto</li>
+        <li>&lt;img&gt; permite insertar imágenes</li>
+        <li>&lt;a&gt; crea enlaces de navegación</li>
+        <li>&lt;ul&gt; y &lt;li&gt; construyen listas</li>
+    </ul>
+
+    <p>
+        El uso adecuado de estas etiquetas no solo mejora la organización del contenido,
+        sino que también facilita el mantenimiento del código y la comprensión del
+        documento por parte de otros desarrolladores.
+    </p>
+</section>
+
+<section id="estructura" class="seccion">
+    <h2>Estructura General de una Página Web</h2>
+
+    <p>
+        La estructura general de una página web es el conjunto de elementos básicos
+        que permiten organizar correctamente el contenido para que pueda ser interpretado
+        por los navegadores y visualizado por los usuarios de forma clara y ordenada.
+        Esta estructura se construye principalmente con el lenguaje HTML y comienza
+        con la declaración (!DOCTYPE html), que indica el tipo de documento, seguida 
+        de la etiqueta (html), dentro de la cual se dividen dos partes fundamentales: 
+        el (head) y el (body). En la sección (head) se colocan los datos 
+        informativos de la página, como el título que aparece en la pestaña 
+        del navegador, los enlaces a hojas de estilo CSS, configuraciones y 
+        metadatos, mientras que en el (body) se encuentra todo el contenido 
+        visible, como textos, imágenes, enlaces, botones, tablas, formularios 
+        y otros elementos interactivos. Esta organización permite que la 
+        página funcione correctamente, facilite la navegación, mejore la 
+        experiencia del usuario y sirva como base para integrar diseño con 
+        CSS y dinamismo con JavaScript, logrando así páginas web modernas,
+        funcionales y bien estructuradas.
+        <img src="estructura.png" class="derecha">
+    </p>
+
+    <p>
+        Teniendo en cuenta esta estructura sencilla , se puede crear y diseñar 
+        una buena pagina web:
+    </p>
+
+    <ol>
+        <li>Declaración del tipo de documento</li>
+        <li>Etiqueta principal del documento</li>
+        <li>Sección de configuración</li>
+        <li>Sección de contenido visible</li>
+    </ol>
+</section>
+
+<section id="educacion" class="seccion">
+    <h2>📚 Importancia de HTML en las Instituciones Educativa</h2>
+
+    <p>
+        El HTML desempeña un papel fundamental en la formación educativa actual, ya 
+        que constituye la base del desarrollo web y permite a los estudiantes comprender
+        cómo se construyen las páginas y aplicaciones que utilizan diariamente en Internet.
+         Aprender HTML no solo fomenta habilidades técnicas, sino que también desarrolla el 
+         pensamiento lógico, la creatividad y la capacidad de resolver problemas, competencias
+          esenciales en el mundo digital moderno.
+    </p>
+
+    <p>
+        Además, al ser un lenguaje sencillo y accesible, facilita que los estudiantes se inicien 
+        en la programación y en las tecnologías de la información, motivándolos a crear sus 
+        propios proyectos, páginas web y recursos digitales. El conocimiento de HTML también
+         mejora la alfabetización digital, permitiendo a los alumnos pasar de ser simples usuarios
+         de la tecnología a creadores activos de contenido, lo que fortalece su preparación 
+         académica y profesional en un entorno cada vez más tecnológico. Por ello, la enseñanza 
+         de HTML en el ámbito educativo contribuye significativamente al desarrollo integral del 
+         estudiante y a su adaptación a las exigencias del siglo XXI.
+    </p>
+    <p> 
+        Ayuda a: 
+        <img src="importancia.jfif" class="derecha">
+         </p>
+
+    <ul>
+        <li>Comprender cómo funcionan las páginas web y cómo se organiza la información en Internet.</li>
+        <li>Desarrollar habilidades digitales básicas, necesarias en el mundo académico y profesional.</li>
+        <li>Fortalecer el pensamiento lógico y estructurado, al organizar contenidos de forma ordenada.</li>
+        <li>Fomentar la creatividad, permitiendo a los estudiantes diseñar y crear sus propios proyectos web.</li>
+        <li>Mejorar la alfabetización tecnológica, convirtiendo a los estudiantes en creadores y no solo en usuarios de la tecnología.</li>
+    </ul>
+</section>
+
+<section id="juego" class="seccion">
+<h2>Breakout</h2>
+        <p>Mueve la paleta con flechas o A/D. Presiona P para pausar. Rompe todos los ladrillos antes de quedarte sin vidas.</p>
+        <div class="breakout-info">
+          <span id="bo-score">Puntos: 0</span>
+          <span id="bo-vidas">Vidas: 3</span>
+          <span id="bo-estado">Estado: En juego</span>
+          <span id="bo-dimensiones">Tamaño: 480x320</span>
+          <button class="btn secundario" id="bo-reiniciar">Reiniciar</button>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="breakout-canvas" width="480" height="320" aria-label="Juego Breakout"></canvas>
+        </div>
+      </section>
+    </main>
+</section>
+
+
+</main>
+
+<footer>
+    <p>© 2026 - Proyecto-Guia Educativa de HTML  para estudiantes | Primero de Informática</p>
+</footer>
+
+<script src="breakout.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
